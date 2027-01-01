@@ -34,15 +34,15 @@
     .intro .big { margin: 8px 0 10px; font-size: clamp(16px, 5.2vw, 27px); font-weight: 800; letter-spacing: -.02em; }
     .intro mark { padding: 0 4px; color: inherit; background: linear-gradient(transparent 55%, #FFE27A 55%); }
     .small { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 22px; background: #FFFFFF; font-size: 16px; font-weight: 500; }
-    .links { display: grid; gap: 16px; margin: 24px 0 0; padding: 0; list-style: none; }
+    .links { display: grid; gap: 12px; width: 90%; max-width: 440px; margin: 24px auto 0; padding: 0; list-style: none; }
     .links a {
-      display: grid; place-items: center; min-height: 66px; padding: 12px 24px; border-radius: 33px;
-      background: var(--button); font-size: 17px; font-weight: 500; box-shadow: 0 6px 14px rgba(70, 110, 155, .14);
+      display: grid; place-items: center; min-height: 56px; padding: 10px 20px; border-radius: 28px;
+      background: var(--button); font-size: 16px; font-weight: 500; box-shadow: 0 6px 14px rgba(70, 110, 155, .14);
     }
     .note { margin: 24px 0 14px; font-size: 15px; }
-    .photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 14px 14px 18px; border-radius: 34px; background: var(--button); box-shadow: 0 6px 14px rgba(70, 110, 155, .14); }
-    .photos img { display: block; width: 100%; aspect-ratio: 1; margin-bottom: 10px; border-radius: 26px; object-fit: cover; }
-    .photos a { font-size: 15px; font-weight: 500; }
+    .photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 90%; max-width: 440px; margin: 0 auto; padding: 12px 12px 14px; border-radius: 30px; background: var(--button); box-shadow: 0 6px 14px rgba(70, 110, 155, .14); }
+    .photos img { display: block; width: 100%; aspect-ratio: 1; margin-bottom: 8px; border-radius: 22px; object-fit: cover; }
+    .photos a { font-size: 14px; font-weight: 500; }
     .links a:hover, .photos a:hover, .small:hover { text-decoration: underline; text-underline-offset: 4px; }
     @media (min-width: 640px) {
       main { min-height: calc(100vh - 32px); margin-top: 32px; padding: 76px 34px 64px; border: 16px solid var(--edge); border-bottom: 0; border-radius: 88px 88px 0 0; }
