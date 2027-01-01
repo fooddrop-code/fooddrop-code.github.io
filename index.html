@@ -39,14 +39,10 @@
       display: grid; place-items: center; min-height: 56px; padding: 10px 20px; border-radius: 28px;
       background: var(--button); font-size: 16px; font-weight: 500; box-shadow: 0 6px 14px rgba(70, 110, 155, .14);
     }
-    .note { margin: 24px 0 14px; font-size: 15px; }
-    .photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 90%; max-width: 440px; margin: 0 auto; padding: 12px 12px 14px; border-radius: 30px; background: var(--button); box-shadow: 0 6px 14px rgba(70, 110, 155, .14); }
-    .photos img { display: block; width: 100%; aspect-ratio: 1; margin-bottom: 8px; border-radius: 22px; object-fit: cover; }
-    .photos a { font-size: 14px; font-weight: 500; }
-    .ad { width: 90%; max-width: 440px; margin: 20px auto 10px; color: #A3160F; font-size: 15px; font-weight: 700; }
-    .shop { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 90%; max-width: 440px; margin: 0 auto; }
-    .shop a { display: grid; place-items: center; min-height: 56px; padding: 8px 10px; border-radius: 22px; background: #FFFFFF; font-size: 14px; font-weight: 500; }
-    .links a:hover, .photos a:hover, .shop a:hover, .small:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .ad { width: 90%; max-width: 440px; margin: 28px auto 12px; color: #A3160F; font-size: 15px; font-weight: 700; }
+    .shop { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 90%; max-width: 440px; margin: 0 auto; padding: 16px 8px; border-radius: 30px; background: #FFFFFF; box-shadow: 0 6px 14px rgba(70, 110, 155, .14); }
+    .shop iframe { flex: none; display: block; border: 0; }
+    .links a:hover, .small:hover { text-decoration: underline; text-underline-offset: 4px; }
     @media (min-width: 640px) {
       main { min-height: calc(100vh - 32px); margin-top: 32px; padding: 76px 34px 64px; border: 16px solid var(--edge); border-bottom: 0; border-radius: 88px 88px 0 0; }
     }
@@ -70,17 +66,11 @@
       <li><a href="https://fooddrop-code.github.io/02-food-trends/">002 요즘 뭐가 유행해?</a></li>
     </ul>
 
-    <p class="note">같은 첨가물인데 하는 일이 달라요.<br>사진을 누르면 이유를 볼 수 있어요.</p>
-    <div class="photos">
-      <a href="https://fooddrop-code.github.io/02-additive-roles/#2008040501561/카라기난"><img src="ham.jpg" alt="">햄 속 카라기난</a>
-      <a href="https://fooddrop-code.github.io/02-additive-roles/#199805750019/카라기난"><img src="icecream.jpg" alt="">아이스크림 속 카라기난</a>
-    </div>
-
     <!-- 쿠팡 파트너스 광고. 아래 안내 문구는 링크가 있는 동안 지우면 안 됩니다. -->
     <p class="ad">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <div class="shop">
-      <a href="https://link.coupang.com/a/jXi087tkvQ" target="_blank" rel="sponsored noopener">[광고] 스팸 클래식<br>쿠팡에서 보기</a>
-      <a href="https://link.coupang.com/a/jXi210v8o0" target="_blank" rel="sponsored noopener">[광고] 투게더<br>쿠팡에서 보기</a>
+      <iframe src="https://coupa.ng/csofcA" title="광고: 스팸 클래식 200g 3개, 쿠팡" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>
+      <iframe src="https://coupa.ng/csoeL2" title="광고: 투게더 바닐라 900ml 1개, 쿠팡" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url"></iframe>
     </div>
   </main>
 </body>
